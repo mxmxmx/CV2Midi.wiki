@@ -14,7 +14,7 @@ as things are, when listening to incoming midi messages, the module will adjust 
 
 - to **reset** the module to defaults (note/velocity): in normal operation, press the learn button for ca. 7 seconds or so (until the LED next to the button lights up). release the button.
 
-###note
+### note
 when re-mapping the secondary CV inputs/knobs to some control change message, the module simultaneously sets a **fixed velocity value** for that channel, based on the position of the knob (so you typically don't what to have a CV source plugged into the velocity input while doing this): turn it all the way up for 127, center-position for ~60 velocity, or all the way down to make it 0 (this will essentially silence the channel as far as note-on messages are concerned, ie only make it output CC).
 
 the default settings are: 
