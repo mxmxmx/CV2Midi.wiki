@@ -1,4 +1,4 @@
-The module features a basic **"learn" mode**, which can be used to reconfigure midi-channel, default note-number (= whatever corresponds to OV), and the behaviour of the secondary CV input/knob (make it send CC rather than velocity). 
+The module features a basic **"learn" mode**, which can be used to reconfigure midi-channel, default note-number (= whatever corresponds to 0V), and the behaviour of the secondary CV input/knob (make it send CC rather than velocity). 
 
 **note** that when re-mapping the secondary CV inputs/knobs to some control change message, the module simultaneously sets a **fixed velocity value** for that channel, based on the position of the knob (so you typically don't what to have a CV source plugged into the velocity input while doing this): turn it all the way up for 127, center-position for ~60 velocity, or all the way down to make it 0 (this will essentially silence the channel as far as note-on messages are concerned, ie only make it output CC).
 
