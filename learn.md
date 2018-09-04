@@ -1,8 +1,14 @@
-The module features a basic **"learn" mode**, which can be used to reconfigure midi-channel, default note-number (= whatever corresponds to 0V), and the behaviour of the secondary CV input/knob (make it send CC rather than velocity). 
+The module features a basic **"learn" mode**, which can be used to reconfigure midi-channel, default note-number (= whatever corresponds to 0V), and the behaviour of the secondary CV input/knob (make it send CC rather than velocity). "learn" mode is entered by (simply) hitting the learn button during normal operation. select a channel by pressing the button (repeatedly). double-click to arm a channel. 
+
+- **channel select**: pressing the learn button will cycle through the 5 channels
+
+- **arm channel**: double-click. the channel LED will start flashing and listen to incoming midi messages. (press the button again to disarm the channel).
+
+- **exit/save**: long-press
+
+- to **reset** the module to defaults (note/velocity): in normal operation, press the learn button for ca. 7 seconds or so (until the LED next to the button lights up). release the button.
 
 **note** that when re-mapping the secondary CV inputs/knobs to some control change message, the module simultaneously sets a **fixed velocity value** for that channel, based on the position of the knob (so you typically don't what to have a CV source plugged into the velocity input while doing this): turn it all the way up for 127, center-position for ~60 velocity, or all the way down to make it 0 (this will essentially silence the channel as far as note-on messages are concerned, ie only make it output CC).
-
-"learn" mode is entered by (simply) hitting the learn button during normal operation. select a channel by pressing the button (repeatedly). double-click to arm a channel. 
 
 the default settings are: 
 
@@ -14,11 +20,4 @@ the default settings are:
 
 as things are, when listening to incoming midi messages, the module will adjust either a channel's midi channel and the channel default pitch (if receiving note-on messages) **and/or** midi channel and CC control numbers (0-127) (if receiving CC messages); any other message type will be ignored.
 
-- **channel select**: pressing the learn button will cycle through the 5 channels
-
-- **arm channel**: double-click. the channel LED will start flashing and listen to incoming midi messages. (press the button again to disarm the channel).
-
-- **exit/save**: long-press
-
-- to **reset** the module to defaults (note/velocity): in normal operation, press the learn button for ca. 7 seconds or so (until the LED next to the button lights up). release the button.
 
