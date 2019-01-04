@@ -6,7 +6,9 @@
 
 ### basic usage:
 
-... is simple: there's five channels, each with a trigger input, primary CV input (pitch), and secondary CV input + offset (velocity). each channel is basically a sample+hold stage, so to send a note, say, from channel 3, patch a clock signal into channel 3's trigger input (that's the leftmost jack) and turn up the velocity pot (zero velocity notes won't be sent, and neither will the corresponding channel LED light up if hit by a trigger). if using the default settings (see below), this should send a note (60) on midi channel 3; the velocity will depend on the potentiometer setting. 
+... is simple: there's five channels, each with (from left to right) a trigger input, primary CV input (pitch), and secondary CV input + offset (velocity). 
+
+each channel is basically a **sample+hold stage**, so to send a note from, say, channel 3, patch a clock signal into channel 3's trigger input (that's the leftmost jack) and turn up the velocity pot (zero velocity notes won't be sent, and neither will the corresponding channel LED light up if hit by a trigger). if using the default settings (see below), this should send a note (60) on midi channel **3**; the velocity will depend on the potentiometer setting. 
 
 ### the default settings are:
 
@@ -22,7 +24,7 @@ channel 5: midi channel 5 / note number 60 / velocity
 
 ### advanced usage:
 
-to change the default settings, see [here](https://github.com/mxmxmx/CV2Midi/wiki/learn) how to use the "learn" mode. alternatively, you may want to take a look at the [code](https://github.com/mxmxmx/CV2Midi/blob/master/software/C2M_X/APP_CV2MIDI.ino) and change the channel behaviour in the firmware.
+to change the default settings, see [here](https://github.com/mxmxmx/CV2Midi/wiki/learn) for how to use the "learn" mode. alternatively, you may want to take a look at the [code](https://github.com/mxmxmx/CV2Midi/blob/master/software/C2M_X/APP_CV2MIDI.ino) and change the channel behaviour in the firmware.
 
 
 
