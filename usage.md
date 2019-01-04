@@ -1,9 +1,7 @@
-# use
-
 ### first things first:
 
 - before using the module, make sure it's properly [calibrated](https://github.com/mxmxmx/CV2Midi/wiki/calibration).
-- also make sure you have a suitable midi/TRS cable [such as this one](https://www.arturia.com/store/accessories/beatstepproreplacementcablekit) (ie, the "grey" ones).
+- also make sure you have a suitable midi/TRS cable, [such as this one](https://www.arturia.com/store/accessories/beatstepproreplacementcablekit) (ie, the "grey" ones).
 - finally, make sure the module is set to the correct "type A/B"-setting to work with your midi device / adapter cable (that's the A/B switches on the back of the module)
 
 ### basic usage:
