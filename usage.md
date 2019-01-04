@@ -11,9 +11,13 @@
 ### the default settings are:
 
 channel 1: midi channel 1 / note number 60 / velocity
+
 channel 2: midi channel 2 / note number 60 / velocity
+
 channel 3: midi channel 3 / note number 60 / velocity
+
 channel 4: midi channel 4 / note number 60 / velocity
+
 channel 5: midi channel 5 / note number 60 / velocity
 
 ### advanced usage:
