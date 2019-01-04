@@ -4,4 +4,6 @@
 
 [calibration](https://github.com/mxmxmx/CV2Midi/wiki/calibration)
 
+[use](https://github.com/mxmxmx/CV2Midi/wiki/usage)
+
 [learn mode](https://github.com/mxmxmx/CV2Midi/wiki/learn)
