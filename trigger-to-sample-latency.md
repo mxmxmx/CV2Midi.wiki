@@ -1,6 +1,6 @@
-the firmware allows to adjust the **trigger-to-sample latency**, which can be useful especially when re-quantizing _stepped_ voltages (like from a sequencer). in such cases, to achieve the desired result (= sampling the target value, rather than some intermediate value), it can make sense to **increase** the processing latency of the CV2midi to account for slew/delay/settling times. 
+the firmware allows to adjust the **trigger-to-sample latency**, which can be useful especially when re-quantizing _stepped_ voltages (like from a sequencer). in such cases, to achieve the desired result (= sampling the target voltage level, rather than some intermediate level), it can make sense to **increase** the processing latency of the CV2midi module to account for variations in slew/delay/settling times. 
 
-## to adjust the trigger-to-sample latency, do the following:
+### to adjust the trigger-to-sample latency, do the following:
 
 - long press the "learn" button (the learn LED will start to blink).
 - push the "learn" button to cycle through the six available latency settings (indicated by the trigger LEDs):
