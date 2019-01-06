@@ -7,3 +7,5 @@
 [use](https://github.com/mxmxmx/CV2Midi/wiki/usage)
 
 [learn mode](https://github.com/mxmxmx/CV2Midi/wiki/learn)
+
+[trigger-to-sample-latency](https://github.com/mxmxmx/CV2Midi/wiki/trigger-to-sample-latency)
