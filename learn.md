@@ -4,7 +4,9 @@ The module features a basic **"learn" mode**, which can be used to reconfigure
 - a channel's default note-number (= whatever corresponds to 0V), and 
 - the behaviour of the secondary CV input/knob (make it send CC rather than velocity). 
 
-as things are, when listening to incoming midi messages, the module will adjust either midi channel and the channel default pitch (if receiving note-on messages) **and/or** midi channel and CC control numbers (0-127) (if receiving CC messages); any other message type will be ignored. "learn" mode is entered by (simply) hitting the learn button during normal operation. select a channel by pressing the button (repeatedly). double-click to arm a channel:
+as things are, when listening to incoming midi messages, the module will adjust either midi channel and the channel default pitch (if receiving note-on messages) **and/or** midi channel and CC control numbers (0-127) (if receiving CC messages); any other message type will be ignored. 
+
+"learn" mode is entered by (simply) hitting the learn button during normal operation. select a channel by pressing the button (repeatedly). double-click to arm a channel:
 
 - **channel select**: pressing the learn button will cycle through the 5 channels
 
