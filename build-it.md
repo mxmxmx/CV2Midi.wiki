@@ -7,6 +7,12 @@
 #### bottom side, populated, w/ teensy 3.2 attached:
 ![](https://c2.staticflickr.com/2/1967/44261529515_c1cce44567_k.jpg)
 
+#### prepare the teensy: 
+
+- **you have to cut one trace**, to separate V_USB and the external/eurorack PSU. this is the trace: 
+
+  ![](https://c1.staticflickr.com/3/2344/32793071366_c3c8b2a7dd_b.jpg)
+
 ## firmware:
 
 #### step 1): get the IDE + teensyduino add-on. 
