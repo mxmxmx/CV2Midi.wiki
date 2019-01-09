@@ -8,6 +8,8 @@
 ![](https://c2.staticflickr.com/2/1967/44261529515_c1cce44567_k.jpg)
 
 ## firmware
+
+x
 #### step 1): get the IDE + teensyduino add-on. 
 
 - if you don’t have it already, you need to install the arduino IDE as well as the teensyduino add-on.
