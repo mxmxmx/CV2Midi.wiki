@@ -1,5 +1,7 @@
 ## main board:
 
+building the module should be straightforward; just follow the silkscreen ... 
+
 #### top side, populated:
 
 ![](https://c2.staticflickr.com/2/1917/44261531035_da61e0260e_k.jpg)
