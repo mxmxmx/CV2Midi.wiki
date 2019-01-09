@@ -21,10 +21,10 @@
 
 - open the file called C2M_X.ino. now make sure you:
 
- - select teensy 3.2/3.1 in `Tools > Board`. and
- - select 120MHz optimized (overclock) in `Tools > CPU Speed`. and
- - select Faster (= o2) in `Tools > Optimize` (teensyduino 1.34 and 1.35)
- - hit compile ... and download to your board 
+  - select teensy 3.2/3.1 in `Tools > Board`. and
+  - select 120MHz optimized (overclock) in `Tools > CPU Speed`. and
+  - select Faster (= o2) in `Tools > Optimize`, then
+  - hit compile ... and download to your board 
 
 #### step 4): calibrate
 
