@@ -1,6 +1,6 @@
 ## main board:
 
-building the module should be straightforward; just follow the silkscreen ... 
+building the module should be straightforward; just follow the silkscreen ... (the unmarked passives are 100n)
 
 #### top side, populated:
 
