@@ -4,7 +4,7 @@ building the module should be straightforward; just follow the silkscreen ...
 
 NB: 
 - the unmarked passives are 100n
-- the resistors labelled "LED" are ... for the LEDs. as per the [BOM](https://github.com/mxmxmx/CV2Midi/blob/master/hardware/BOM.md), use ultrabright LEDs and a correspondingly large resistor value (typically, that'll be something > 10k)
+- the resistors labelled "LED" are ... for the LEDs. as per the [BOM](https://github.com/mxmxmx/CV2Midi/blob/master/hardware/BOM.md), use ultrabright LEDs and a correspondingly large resistor value (typically, that'll be something > 10k, depending on preference)
 
 #### top side, populated:
 
