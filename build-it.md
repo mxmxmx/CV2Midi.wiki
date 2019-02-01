@@ -22,9 +22,12 @@ NB:
 ## firmware:
 
 - There are two ways of getting the firmware onto your module:
-  - Method A: upload a pre-compiled HEX file. this is easy and quick. or
-  - Method B: install the Arduino IDE and the Teensyduino add-on and compile the code yourself. 
-- either way, you’ll need: a micro-usb cable (make sure this isn’t for charging only, but data transfer).
+
+  - **Method A**: upload a pre-compiled HEX file. this is easy and quick. or
+  - **Method B**: install the Arduino IDE and the Teensyduino add-on and compile the code yourself. 
+
+- either way, you’ll need: a **micro-usb cable** (make sure this isn’t for charging only, but data transfer).
+
 - NB: the following steps assume that you have **cut** the usb trace (which is a safe thing to do), see above.
 
 ### Method A. 
