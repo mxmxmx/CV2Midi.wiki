@@ -19,12 +19,12 @@ NB:
 
   ![](https://c1.staticflickr.com/3/2344/32793071366_c3c8b2a7dd_b.jpg)
 
-## firmware:
+# firmware:
 
 - There are two ways of getting the firmware onto your module:
 
-  - **Method A**: upload a pre-compiled HEX file. this is easy and quick. or
-  - **Method B**: install the Arduino IDE and the Teensyduino add-on and compile the code yourself. 
+  - **Method A**: upload a/the pre-compiled [HEX file](https://github.com/mxmxmx/CV2Midi/releases). this is easy and quick. or
+  - **Method B**: install the Arduino IDE and the Teensyduino add-on, and compile the code yourself. 
 
 - either way, you’ll need: a **micro-usb cable** (make sure this isn’t for charging only, but data transfer).
 
