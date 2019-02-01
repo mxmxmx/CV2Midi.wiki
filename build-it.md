@@ -21,6 +21,28 @@ NB:
 
 ## firmware:
 
+- There are two ways of getting the firmware onto your module:
+  - Method A: upload a pre-compiled HEX file. this is easy and quick. or
+  - Method B: install the Arduino IDE and the Teensyduino add-on and compile the code yourself. 
+- either way, you’ll need: a micro-usb cable (make sure this isn’t for charging only, but data transfer).
+- NB: the following steps assume that you have **cut** the usb trace (which is a safe thing to do), see above.
+
+### Method A. 
+
+#### step 1): download the [teensy loader app](https://www.pjrc.com/teensy/loader.html).
+
+#### step 2): download the hex file: [releases](https://github.com/mxmxmx/CV2Midi/releases).
+
+#### step 3): load the file.
+
+- make sure a USB cable is connected to the Teensy, and that the module is powered up
+- press the program push switch on the Teensy board (on the back of the module)
+- (you should briefly see a progress bar as the firmware is uploaded)
+- if not, click the program icon, or choose `program` from the operation menu in loader app.
+- that should be it.
+
+### Method B.
+
 #### step 1): get the IDE + teensyduino add-on. 
 
 - if you don’t have it already, you need to install the arduino IDE as well as the teensyduino add-on.
