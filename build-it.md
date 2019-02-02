@@ -25,6 +25,7 @@ NB:
 
 ![](https://c2.staticflickr.com/8/7906/39993654673_b9010942cc_b.jpg)
 - there's just one (ummarked) passive on there, that's the resistor for the "learn" LED. (again, the value will somewhat depend on your preferences / choice of LED).
+- LED anode (long leg) < > square pad.
 - ignore the electrolytic cap on the very top of the board (near the top-most potentiometer); or if you have, you can put in a subminiature 1uF or the like.
 - also: don't forget you need two **stereo** (!) jacks for the midi input and output; and (as always) it'll make sense to fit the panel first before soldering the jacks/pots.
 
