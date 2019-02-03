@@ -7,6 +7,10 @@ building the module should be straightforward; just follow the silkscreen ...
 NB: 
 - the unmarked passives are `100n`
 - the resistors labelled "LED" are ... for the LEDs. as per the [BOM](https://github.com/mxmxmx/CV2Midi/blob/master/hardware/BOM.md), use ultrabright LEDs and correspondingly large resistor values (typically, that'll be something > `10k`, depending on preference)
+- voltages to check: 
+  - does the LM1117 output 5V? 
+  - does the ADP150 output 3.3V? 
+  - does the LM4040 output -10V?
 
 #### top side, populated:
 
