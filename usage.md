@@ -1,6 +1,4 @@
-body {
-  background: #eee;
-}
+
 ### first things first:
 
 - before using the module, make sure it's properly [calibrated](https://github.com/mxmxmx/CV2Midi/wiki/calibration).
