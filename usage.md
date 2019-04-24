@@ -14,7 +14,7 @@
 
 where both CV inputs track V/oct. highlighted below is channel #1: 
 
-![](https://c2.staticflickr.com/8/7903/46824572161_924fb54f63_k.jpg){:height="50%" width="50%"}
+![](https://c2.staticflickr.com/8/7903/46824572161_924fb54f63_k.jpg) <!-- .element style="border: 0; background: None; box-shadow: None" -->
 
 
 each channel is basically a **sample+hold stage**, so to send a note from, say, channel 3, patch a **clock signal** into channel 3's trigger input (that's the leftmost jack) and **turn up** the velocity pot (zero velocity notes won't be sent, and neither will the corresponding channel LED light up if/when hit by a trigger). if using the default settings (see below), this should send a note (note number 60) on midi channel **3**, 60 being the default note number (= 0V); the velocity will depend on the potentiometer setting.  
