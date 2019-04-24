@@ -39,7 +39,7 @@ channel 5: midi channel 5 / note number 60 / velocity
 
 ### advanced usage:
 
-to change the default settings, see [here](https://github.com/mxmxmx/CV2Midi/wiki/learn) for how to use the "learn" mode. alternatively, you may want to take a look at the [code](https://github.com/mxmxmx/CV2Midi/blob/master/software/C2M_options.h) and hardcode/change the default values in the firmware.
+to change the default settings, see [here](https://github.com/mxmxmx/CV2Midi/wiki/learn) for how to use the "learn" mode. alternatively, you may want to take a look at the [code](https://github.com/mxmxmx/CV2Midi/blob/master/software/C2M_X/C2M_options.h) and hardcode/change the default values in the firmware.
 
 
 
