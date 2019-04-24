@@ -27,3 +27,4 @@ the default settings are:
 - channel 4: midi channel 4 / note number 60 / velocity
 - channel 5: midi channel 5 / note number 60 / velocity
 
+NB: these values can be adjusted in [C2M_options.h](https://github.com/mxmxmx/CV2Midi/blob/master/software/C2M_X/C2M_options.h)
