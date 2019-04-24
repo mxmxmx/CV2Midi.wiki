@@ -15,7 +15,7 @@
 
 where both CV inputs track V/oct. highlighted below is channel #1: 
 
-![](https://c2.staticflickr.com/8/7903/46824572161_924fb54f63_k.jpg)
+![](https://live.staticflickr.com/65535/46824572161_0fece3527a_b.jpg)
 
 
 each channel is basically a **sample+hold stage**, so to send a note from, say, channel 3, patch a **clock signal** into channel 3's trigger input (that's the leftmost jack) and **turn up** the velocity pot (zero velocity notes won't be sent, and neither will the corresponding channel LED light up if/when hit by a trigger). if using the default settings (see below), this should send a note (note number 60) on midi channel **3**, 60 being the default note number (= 0V); the velocity will depend on the potentiometer setting.  
@@ -38,7 +38,7 @@ channel 5: midi channel 5 / note number 60 / velocity
 
 ### advanced usage:
 
-to change the default settings, see [here](https://github.com/mxmxmx/CV2Midi/wiki/learn) for how to use the "learn" mode. alternatively, you may want to take a look at the [code](https://github.com/mxmxmx/CV2Midi/blob/master/software/C2M_X/APP_CV2MIDI.ino) and change the channel behaviour in the firmware.
+to change the default settings, see [here](https://github.com/mxmxmx/CV2Midi/wiki/learn) for how to use the "learn" mode. alternatively, you may want to take a look at the [code](https://github.com/mxmxmx/CV2Midi/blob/master/software/C2M_options.h) and hardcode/change the default values in the firmware.
 
 
 
